@@ -36,7 +36,7 @@ def get_env_int(*keys, default=0):
 # Built-in fallbacks from your cTrader Open API Read-Only credentials & US30 Symbol ID (1287)
 DEFAULT_CLIENT_ID = "40052_sFwZLFliw9QV9nZ5jODc1hClaf2IfOn6f3vXYRzgY4wEbzpn1k"
 DEFAULT_CLIENT_SECRET = "658cBabOPePzrjV5zknPetyoJECizdvg3hQcA8nlZDI29WT2nu"
-DEFAULT_ACCESS_TOKEN = "k-KgV20T1eC0taKCQFH6wlJPU2jCyv-vl4QryAQXKz4"
+DEFAULT_ACCESS_TOKEN = "SMuu5KGG4-1szgInNS3kEL3c6YFClA5SbD_AJEsmVFU"
 DEFAULT_SYMBOL_ID = 1287
 
 CLIENT_ID = get_env_str("CTRADER_CLIENT_ID", "CLIENT_ID", "CTRADER_ID", "APP_CLIENT_ID", default=DEFAULT_CLIENT_ID)
